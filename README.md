@@ -36,4 +36,12 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ayush-web28/LeetCode/tree/master/0319-bulb-switcher) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
