@@ -12,6 +12,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -24,6 +25,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -40,8 +42,13 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
+| [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
