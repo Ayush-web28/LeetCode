@@ -17,6 +17,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -34,6 +35,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ayush-web28/LeetCode/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -51,4 +53,5 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
