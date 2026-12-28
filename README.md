@@ -36,6 +36,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Ayush-web28/LeetCode/tree/master/0319-bulb-switcher) |
+| [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
@@ -44,15 +45,25 @@ Collection of my accepted LeetCode solutions in C++.
 ## Array
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
+## Design
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
