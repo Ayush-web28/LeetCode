@@ -22,10 +22,12 @@ Collection of my accepted LeetCode solutions in C++.
 ## Greedy
 |  |
 | ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Ayush-web28/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Ayush-web28/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -47,6 +49,7 @@ Collection of my accepted LeetCode solutions in C++.
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/Ayush-web28/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
