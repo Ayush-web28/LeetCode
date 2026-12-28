@@ -16,6 +16,7 @@ Collection of my accepted LeetCode solutions in C++.
 ## String
 |  |
 | ------- |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ayush-web28/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
