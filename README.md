@@ -11,11 +11,13 @@ Collection of my accepted LeetCode solutions in C++.
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayush-web28/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayush-web28/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ayush-web28/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Ayush-web28/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -33,6 +35,7 @@ Collection of my accepted LeetCode solutions in C++.
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayush-web28/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ayush-web28/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -48,6 +51,7 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayush-web28/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/Ayush-web28/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ayush-web28/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Ayush-web28/LeetCode/tree/master/3842-toggle-light-bulbs) |
