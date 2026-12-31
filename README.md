@@ -73,4 +73,8 @@ Collection of my accepted LeetCode solutions in C++.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ayush-web28/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ayush-web28/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
